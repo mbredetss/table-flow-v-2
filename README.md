@@ -17,4 +17,14 @@ Saat saya mengembangkan API ini, saya memiliki problem yang dimana saya hanya me
 - Postgresql
 - Payment gateway: Midtrans
 
-### Front-end (on-progress)
+### Front-end: Angular
+
+## Screenshoot
+- Manajemen Menu
+![alt text](images/menu-management.png)
+- Pantau Orderan Realtime
+![alt text](images/order.png)
+- Daftar Menu
+![alt text](images/menu.png)
+- Pembayaran Pesanan
+![alt text](images/pembayaran.png)
