@@ -9,10 +9,13 @@ const app = express();
 
 const corsOptions = {
     origin: [
-        'https://table-flow-v-2-cashier.mr-mighdadjaba.workers.dev',
-        'https://table-flow-v-2-admin.mr-mighdadjaba.workers.dev',
-        'https://table-flow-v-2-customer.mr-mighdadjaba.workers.dev',
-    ],
+    'http://localhost:4200',
+    'http://localhost:4201',
+    'http://localhost:4202',
+    'https://table-flow-v-2-cashier.mr-mighdadjaba.workers.dev',
+    'https://table-flow-v-2-admin.mr-mighdadjaba.workers.dev',
+    'https://table-flow-v-2-customer.mr-mighdadjaba.workers.dev',
+],
     credentials: true,
 };
 

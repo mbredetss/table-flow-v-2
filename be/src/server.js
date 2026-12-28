@@ -12,4 +12,4 @@ if (process.env.NODE_ENV === 'test') {
 const host = process.env.NODE_ENV !== 'production' ? 'localhost' : '0.0.0.0';
 const port = process.env.PORT;
 
-server.listen(port, () => console.log(`Server running on port ${port}`));
+server.listen(port, host, () => console.log(`Server running on http://${host}:${port}`));
