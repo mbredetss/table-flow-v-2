@@ -25,7 +25,8 @@
     "test:watch": "vitest --watch",
     "test:coverage": "vitest --coverage",
     "migrate": "node-pg-migrate",
-    "migrate:test": "node-pg-migrate --envPath .test.env",
+    "migrate:test": "node-pg-migrate --envPath .test.env", 
+    "seed": "node scripts/seed-admin.js && node scripts/seed-category.js",
     "lint": "eslint ./",
     "lint:fix": "eslint ./ --fix"
   },

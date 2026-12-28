@@ -2,7 +2,7 @@ import { Pool } from 'pg';
 
 class AuthenticationRepositories {
   constructor() {
-    this.pool = new Pool({ connectionString: process.env.DATABASE_URL });
+    this.pool = new Pool();
   }
 
   async addRefreshToken(userId, refreshToken, expiresAt) {
