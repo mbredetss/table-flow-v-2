@@ -19,6 +19,65 @@ Saat saya mengembangkan API ini, saya memiliki problem yang dimana saya hanya me
 
 ### Front-end: Angular
 
+## Cara Menjalankan Projek
+
+### 1. Menjalankan Backend
+
+Masuk ke folder `be`, lalu ikuti langkah-langkah berikut:
+
+1. Copy file `be/.env.example` menjadi `be/.env`, lalu sesuaikan seluruh isi variabelnya (`PORT`, `PGHOST`, `PGUSER`, `PGDATABASE`, `PGPASSWORD`, `PGPORT`, `ACCESS_TOKEN_KEY`, `REFRESH_TOKEN_KEY`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `MIDTRANS_SERVER_KEY`):
+   ```bash
+   cd be
+   cp .env.example .env
+   ```
+2. Jalankan container PostgreSQL dan Backend:
+   ```bash
+   docker compose --env-file .env up
+   ```
+3. Jalankan migrasi database utama:
+   ```bash
+   docker compose exec be npm run migrate up
+   ```
+4. Jalankan migrasi database test:
+   ```bash
+   docker compose exec be npm run migrate:test up
+   ```
+5. Jalankan seeder admin & kategori menu untuk inisialisasi data awal:
+   ```bash
+   docker compose exec be npm run seed
+   ```
+
+### 2. Menjalankan Frontend (Angular)
+
+Setelah backend berjalan, buka terminal baru dari root projek lalu jalankan:
+
+1. Masuk ke folder `fe`:
+   ```bash
+   cd fe
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Jalankan aplikasi frontend (masing-masing di terminal terpisah):
+   ```bash
+   npm run start:customer
+   npm run start:cashier
+   npm run start:admin
+   ```
+   Untuk build production frontend:
+   ```bash
+   npm run build:customer
+   npm run build:cashier
+   npm run build:admin
+   ```
+
+Aplikasi dapat diakses di:
+- **Customer**: `http://localhost:4200`
+- **Cashier**: `http://localhost:4201`
+- **Admin**: `http://localhost:4202`
+- **Backend API**: `http://localhost:3000`
+
 ## Screenshoot
 - Manajemen Menu
 ![alt text](images/menu-management.png)
