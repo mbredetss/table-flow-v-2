@@ -1,6 +1,7 @@
 PRD/*
 TDD/*
 be/node_modules/
+.env
 be/.env
 be/.test.env
 table-flow.excalidraw
